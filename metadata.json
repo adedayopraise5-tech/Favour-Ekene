@@ -1,0 +1,6 @@
+{
+  "name": "Vespera 3D — Modeling, Animation & Visualization Studio",
+  "description": "Professional 3D modeling, sculpting, animation, product visualization, jewelry CAD design, and architectural visualization studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
